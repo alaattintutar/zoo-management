@@ -1,0 +1,5 @@
+*.class
+# IDE/Editor folders
+.idea/
+.vscode/
+*.iml
