@@ -1,26 +1,36 @@
-# Zoo Management System
+<div align="center">
+  
+# 🦁 Zoo Management System
 
-## Overview
-The **Zoo Management System** is a Java-based application designed to manage the operations of a simplified zoo environment. It handles animal populations, employee and visitor access, and food stock tracking.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Abstraction](https://img.shields.io/badge/OOP-Inheritance%20%26%20Polymorphism-blue?style=for-the-badge)
+![App](https://img.shields.io/badge/Simulation-Console-green?style=for-the-badge)
 
-## Features
-- **Animal Management:** Add, track, and interact with various animal species (Lion, Elephant, Penguin, Chimpanzee). Each animal has specific dietary rules and cleaning procedures.
-- **People Roles:** Distinguishes between `Personnel` (who have the authority to feed and clean animals based on specific logic) and `Visitors` (who can only visit the animals).
-- **Food Stock Control:** Keep track of the zoo's food supply, differentiating between Meat, Plant, and Fish.
-- **Command Handling:** Reads simulation commands from external text files and parses tasks like registering visitors, cleaning habitats, and feeding animals based on portion availability.
+*An object-oriented Java ecosystem simulating animal habitats, visitors, and inventory logic.*
 
-## Technical Architecture
-This project follows Object-Oriented Programming (OOP) principles to provide a clean and robust architecture:
-*   **Abstraction & Inheritance:** Subclasses (`Lion`, `Elephant`, `Penguin`, `Personnel`, `Visitor`) inherit and implement behaviors from their abstract parent classes (`Animal`, `People`).
-*   **Encapsulation:** Object states (id, name, amount) are managed gracefully and safely updated through specific behavior routines.
-*   **File I/O:** Decoupled `FileManager` class purely handles data persistence and retrieval through `.txt` structures.
+</div>
 
-## Usage
-The program expects text file parameters to be provided through command line arguments in this exact sequence:
-1. `animalsFile.txt`
-2. `peopleFile.txt`
-3. `foodsFile.txt`
-4. `commandsFile.txt`
-5. `output.txt` (the target file to save execution results)
+## 📌 Overview
+The **Zoo Management System** is a dynamic simulation backend for managing real-world zoo logistics. Taking heavy advantage of deep inheritance and abstraction, it models distinct behaviors for various animals (Lions, Elephants, Penguins, Chimpanzees) and establishes rigorous security protocols between `Personnel` and generic `Visitors` regarding feeding and cleaning operations.
 
-**(Make sure you successfully pass these arguments in your IDE run configuration or command line.)**
+## ✨ Core Features
+- 🐾 **Animal Ecosystem:** Complex inheritance from the abstract `Animal` class natively structures meal capacities, specific habitat cleaning requirements, and dynamic food consumption.
+- 🧑‍💼 **Employee vs. Visitor Logic:** Solidly restricts unauthorized zoo interactions. Personnel can monitor and feed, while Visitors can only conduct sightseeing.
+- 🥩 **Live Inventory Tracking:** Instantly validates and subtracts food stocks (Meat, Plant, Fish) according to precise portion calculations.
+- 🗂️ **Automated Data Intake:** Decoupled `FileManager` natively streams `.txt` simulation parameters straight into active objects.
+
+## ⚙️ Technical Highlights
+- **Engine:** Pure Java using aggressive encapsulation to protect `id` and stock values.
+- **HashMaps:** Rapid mapping mechanisms assigning Strings/Integers mapped securely to native polymorphic identities.
+- **CLI Commands:** Gracefully parses sequential system commands (like `animal visitation`, `feed animal`) and logs real-time simulation output.
+
+## 🚀 Getting Started
+Clone and deploy the zoo simulation:
+
+```bash
+# Compile components
+javac *.java
+
+# Run utilizing the simulation configuration tables
+java Main animals.txt people.txt foods.txt commands.txt output.txt
+```
